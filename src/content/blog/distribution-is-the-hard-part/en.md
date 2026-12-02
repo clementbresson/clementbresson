@@ -32,4 +32,6 @@ None of it depends on us. Sometimes it feels like moving backwards, and weeks ca
 
 Your commercial success will come from distribution. Not from [ten more features](/blog/the-best-saas-feature-is-adding-nothing/) with no users.
 
+Hence [the team I recommend to launch a tech project](/blog/dev-sales-marketing-founding-team/): a developer, a salesperson, a marketer.
+
 Good luck to the founders out there!

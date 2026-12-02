@@ -32,4 +32,6 @@ Ok, ça peut être un peu complexe. Mais ça ne dépend que de nous, et on sait 
 
 De la distribution découlera votre réussite commerciale. Pas des [dix fonctionnalités de plus](/fr/blog/the-best-saas-feature-is-adding-nothing/) sans aucun utilisateur.
 
+D'où [l'équipe que je recommande pour lancer un projet tech](/fr/blog/dev-sales-marketing-founding-team/) : un dev, un commercial, un marketeur.
+
 Bon courage aux entrepreneurs !

@@ -19,3 +19,5 @@ Many projects make the same mistake:
 The more features there are, the less value each one has for the user, and the more they get in the way of understanding the tool.
 
 The perfect SaaS is the one that does an enormous amount with the simplest possible interface.
+
+I came back to it in [one more feature is not always a plus](/blog/refine-rather-than-add-features/).

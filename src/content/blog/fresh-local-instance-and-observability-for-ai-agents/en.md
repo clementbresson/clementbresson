@@ -50,4 +50,6 @@ It is [what I build first when a team hands me its repo](/work-with-me/).
 
 Keep it in mind on your projects ;)
 
+And when all these guardrails end up slowing your agents down, [time your hooks](/blog/time-your-ai-agent-hooks/).
+
 This article was first published on the [Harnessers blog](https://harnessers.dev/en/blog/is-your-codebase-ready-for-an-ai-harness/).

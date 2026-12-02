@@ -50,6 +50,8 @@ In the end, the code behind it:
 - will be far less disposable
 - will be neither over- nor under-engineered, given its role and value in the project
 
+This strategic part is what [matters most in DDD](/blog/strategic-ddd-matters-most/), well before the code.
+
 If all this interests you, go read a book on DDD. I am only paraphrasing and simplifying concepts that go much further than these overviews.
 
 Happy designing!

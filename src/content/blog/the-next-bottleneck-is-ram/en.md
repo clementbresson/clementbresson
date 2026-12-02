@@ -41,4 +41,6 @@ It will be between those who can [run five in parallel](/blog/developer-workflow
 
 More agents also means more code to review, [which is what I handle for the teams I work with](/work-with-me/).
 
+And that price raises one more question: [the machine is becoming a barrier to entry](/blog/ai-dev-machine-barrier-to-entry/), especially for juniors.
+
 How much RAM is in your work machine today? And who decides on the next one?

@@ -19,3 +19,5 @@ Beaucoup de projets font la même erreur :
 Plus les features augmentent, moins elles ont de valeur pour l'utilisateur, mais plus elles nuisent à la compréhension de l'outil.
 
 Le SaaS parfait, c'est celui qui fait énormément avec l'interface la plus simple possible.
+
+J'y suis revenu dans [une feature de plus n'est pas toujours un plus](/fr/blog/refine-rather-than-add-features/).

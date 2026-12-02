@@ -35,4 +35,6 @@ It's also what I encourage in [the developers I coach](/work-with-me/).
 
 Don't let those who say otherwise discourage you.
 
+And digging deeper is how you understand why [expert + AI > expert alone > AI alone](/blog/expert-plus-ai/).
+
 Happy learning, and have a great weekend!

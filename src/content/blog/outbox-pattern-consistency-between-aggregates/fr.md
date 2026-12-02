@@ -64,4 +64,6 @@ Au passage, vous avez [découplé votre code](/fr/blog/coupling-is-the-worst-thi
 
 Bien câbler cette mécanique, c'est [un chantier sur lequel j'aide souvent les équipes](/fr/work-with-me/).
 
+Pour un cas concret où l'outbox prend tout son sens, voir [l'event-driven par l'exemple : supprimer un compte](/fr/blog/event-driven-account-deletion/).
+
 PS : je fais une petite série de vulgarisation de concepts au cœur du DDD ([Eric Evans](https://www.domainlanguage.com/ddd/blue-book/), [Vlad Khononov](https://vladikk.com/page/books/)... etc). C'est du survol pour vous donner envie de creuser. Foncez, c'est passionnant ;)

@@ -57,3 +57,5 @@ So, the steps if you really want to make the most of the agentic era:
 3. Only then, think about automating agent orchestration.
 
 Like everything else: solid foundations let you accelerate faster and faster. Whereas if everything is shaky and fragile: good luck.
+
+To place your team on that path, see [the 6 levels of agentic development](/blog/six-levels-of-agentic-development/).

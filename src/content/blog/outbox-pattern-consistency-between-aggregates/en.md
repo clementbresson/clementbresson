@@ -64,4 +64,6 @@ Along the way, you've [decoupled your code](/blog/coupling-is-the-worst-thing-in
 
 Wiring this up properly is [something I often help teams with](/work-with-me/).
 
+For a concrete case where the outbox really pays off, see [event-driven design by example: deleting an account](/blog/event-driven-account-deletion/).
+
 PS: I'm doing a short series of plain-language takes on concepts at the heart of DDD ([Eric Evans](https://www.domainlanguage.com/ddd/blue-book/), [Vlad Khononov](https://vladikk.com/page/books/)... and others). It's a quick overview to make you want to dig deeper. Go for it, it's fascinating ;)

@@ -41,4 +41,6 @@ Il sera entre ceux qui peuvent en faire tourner [cinq en parallèle](/fr/blog/de
 
 Plus d’agents, c’est aussi plus de code à relire, [ce que je prends en charge pour les équipes avec lesquelles je travaille](/fr/work-with-me/).
 
+Et ce prix pose une question de plus : [la machine devient une barrière à l'entrée](/fr/blog/ai-dev-machine-barrier-to-entry/), surtout pour les juniors.
+
 Combien de RAM sur votre machine de travail aujourd’hui ? Et qui décide de la prochaine ?

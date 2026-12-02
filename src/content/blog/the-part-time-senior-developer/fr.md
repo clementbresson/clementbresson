@@ -50,3 +50,5 @@ Je détaille [comment se déroule cet accompagnement, étape par étape](/fr/blo
 Il y a aussi un monde possible où il n’y a aucun vibe-code dangereux en interne, et où le senior intervient juste quelques jours par mois pour mettre à jour et maintenir ce qui doit l’être.
 
 Ce modèle répond à une [mutation plus large du marché des développeurs](/fr/blog/the-developer-market-is-shifting/), et les meilleurs de ces seniors à temps partiel travaillent de plus en plus [en full remote uniquement](/fr/blog/full-remote-freelance-only/).
+
+Chez un client, je vais plus loin : [des skills sur mesure le rendent autonome](/fr/blog/client-skills-for-autonomy/) sur les tâches simples.

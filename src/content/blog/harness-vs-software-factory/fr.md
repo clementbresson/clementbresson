@@ -57,3 +57,5 @@ Donc, les étapes si vous voulez vraiment tirer parti de la puissance de l'ère 
 3. Ensuite seulement, pensez à automatiser l'orchestration des agents.
 
 C'est comme tout : des bases solides permettent d'accélérer de plus en plus vite. Tandis que si c'est bancal et fragile de tous les côtés : bon courage.
+
+Pour situer votre équipe sur ce chemin, voir [les 6 niveaux du développement agentique](/fr/blog/six-levels-of-agentic-development/).

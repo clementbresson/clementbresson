@@ -50,3 +50,5 @@ I describe [how this support works, step by step](/blog/part-time-support-for-ai
 There is also a version of this where there is no risky vibe-code in-house at all, and the senior simply comes in a few days a month to update and maintain what needs it.
 
 This model answers a [broader shift in the developer market](/blog/the-developer-market-is-shifting/), and the best of these part-time seniors increasingly [work full remote only](/blog/full-remote-freelance-only/).
+
+At one client, I go further: [tailor-made skills make them autonomous](/blog/client-skills-for-autonomy/) on simple tasks.

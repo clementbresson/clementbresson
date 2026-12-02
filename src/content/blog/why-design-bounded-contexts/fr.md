@@ -50,6 +50,8 @@ Au final, le code derrière :
 - sera beaucoup moins jetable
 - ne sera ni over- ni under-engineered, selon son rôle et sa valeur dans le projet
 
+C'est cette partie stratégique qui [compte le plus dans le DDD](/fr/blog/strategic-ddd-matters-most/), bien avant le code.
+
 Si tout ça vous intéresse, foncez lire un livre sur le DDD. Je ne fais ici que paraphraser et vulgariser des concepts qui vont beaucoup plus loin que ces survols.
 
 Bons designs !

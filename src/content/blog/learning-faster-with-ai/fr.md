@@ -35,4 +35,6 @@ C'est aussi ce que j'encourage chez [les développeurs que j'accompagne](/fr/wor
 
 Ne vous laissez pas décourager par ceux qui disent le contraire.
 
+Et c'est en creusant qu'on comprend pourquoi [expert + IA > expert seul > IA seule](/fr/blog/expert-plus-ai/).
+
 Bon apprentissage, et bon week-end !
