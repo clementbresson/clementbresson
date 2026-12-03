@@ -18,6 +18,8 @@ Because with every addition:
 - the product gets a little harder to understand (and the busier it is, the heavier it feels);
 - the perceived value, meanwhile, grows less and less.
 
+![Chart: the more features you add, the harder the product is to understand, while perceived value levels off. Past the crossing point, reworking what exists is worth more than adding.](./features-en.svg)
+
 That is normal: when a tool already meets our need, we stop really looking at the rest.
 
 We all do the same: we skim, we do what we came to do, and we click on 10% of what we see on screen.

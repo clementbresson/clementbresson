@@ -18,6 +18,8 @@ Parce qu'à chaque ajout :
 - le produit devient un peu plus dur à comprendre (et plus c'est chargé, plus ça pèse) ;
 - la valeur perçue, elle, augmente de moins en moins.
 
+![Graphique : plus on ajoute de features, plus la difficulté de compréhension grimpe tandis que la valeur perçue plafonne. Passé le point de croisement, retravailler l'existant a plus de valeur qu'ajouter.](./features-fr.svg)
+
 C'est normal : quand un outil répond déjà à notre besoin, on ne regarde plus vraiment le reste.
 
 On fait tous pareil : on survole, on fait ce qu'on était venu faire, et on clique sur 10 % de ce qu'on voit à l'écran.
