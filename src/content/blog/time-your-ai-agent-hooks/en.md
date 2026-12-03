@@ -25,6 +25,8 @@ All of it wired into hooks.
 
 And it works really well... until everything becomes **slow**.
 
+![Where does a coding agent's time go? 5% on development, 95% on tests and reviews (lint, e2e, hooks, review rounds).](./agent-time-en.svg)
+
 ## We don't observe our agents
 
 The problem: we have observability on production, but rarely on our agents. We don't know where the time goes.

@@ -25,6 +25,8 @@ Le tout branché dans des hooks.
 
 Et ça fonctionne très bien... jusqu'à ce que tout devienne **lent**.
 
+![Où part le temps d'un agent de code ? 5 % pour le développement, 95 % pour les tests et les reviews (lint, e2e, hooks, rounds de review).](./agent-time-fr.svg)
+
 ## On n'observe pas nos agents
 
 Le problème : on a de l'observabilité sur notre prod, mais rarement sur nos agents. On ne sait pas où part le temps.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-label="Where does a coding agent's time go? 5% on development, 95% on tests and reviews (lint, e2e, hooks, review rounds).">
+  <defs>
+    <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#111" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="640" fill="#ffffff"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+    <text x="60" y="90" font-size="20" fill="#666">Where does a coding agent's time go?</text>
+    <text x="60" y="242" font-size="22" fill="#111">Dev</text>
+    <text x="98" y="560" font-size="24" fill="#111">Tests + reviews</text>
+    <text x="98" y="592" font-size="17" fill="#999">lint, e2e, hooks, review rounds…</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#111">
+    <text x="60" y="200" font-size="60">5%</text>
+    <text x="90" y="510" font-size="180">95%</text>
+  </g>
+  <rect x="60" y="268" width="30" height="80" rx="4" fill="#111"/>
+  <rect x="99" y="269" width="640" height="78" rx="4" fill="url(#hatch)" stroke="#111" stroke-width="2"/>
+</svg>
