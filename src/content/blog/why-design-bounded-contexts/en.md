@@ -31,8 +31,8 @@ That way you reduce the organisational constraints on the code, which stays free
 
 All thanks to the context map (the map of your bounded contexts and their relationships):
 
-- Which bounded contexts are upstream? Downstream? (Who depends on whom.)
-- Which ones belong to core subdomains and need to be looked after? (For example with an Anti-Corruption Layer when the core is downstream, or an Open Host Service when it is upstream.)
+- Which bounded contexts are [upstream? Downstream?](/blog/context-map-upstream-downstream/) (Who depends on whom.)
+- Which ones belong to core subdomains and need to be looked after? (For example with an [Anti-Corruption Layer](/blog/ddd-context-mapping-patterns/) when the core is downstream, or an Open Host Service when it is upstream.)
 - Which ones belong to supporting subdomains, and can strategically settle for following another one's model? (Conformist)
 - Could some parts be shared in a Shared Kernel, to avoid too much duplication?
 - Or, on the contrary, live their own lives, each in its own corner? (Separate Ways)

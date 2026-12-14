@@ -45,4 +45,4 @@ C'est ce que je m'impose pour [chaque nouveau métier que je dois apprendre pour
 
 Bon apprentissage !
 
-PS : malheureusement, trop peu de gens ont vraiment appris à apprendre à l'école... mais il n'est jamais trop tard !
+PS : malheureusement, trop peu de gens ont vraiment [appris à apprendre](/fr/blog/ai-cannot-learn-for-you/) à l'école... mais il n'est jamais trop tard !

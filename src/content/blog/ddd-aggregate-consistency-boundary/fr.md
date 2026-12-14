@@ -29,7 +29,7 @@ Dit comme ça, c'est abstrait. Prenons un exemple.
 
 ## Un exemple : la facture et ses items
 
-Vous avez deux entités dans votre programme :
+Vous avez deux [entités](/fr/blog/ddd-entity-identity/) dans votre programme :
 
 - `Invoice`
 - `InvoiceItem`

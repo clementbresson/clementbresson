@@ -29,7 +29,7 @@ Put like that, it's abstract. Let's take an example.
 
 ## An example: the invoice and its items
 
-You have two entities in your program:
+You have two [entities](/blog/ddd-entity-identity/) in your program:
 
 - `Invoice`
 - `InvoiceItem`

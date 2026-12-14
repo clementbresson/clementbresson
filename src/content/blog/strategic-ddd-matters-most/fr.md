@@ -11,11 +11,11 @@ Le plus important du DDD ne contient pas une seule ligne de code.
 
 Et pourtant, en bons techs que nous sommes, on tombe naturellement dans le « comment » :
 
-- Entities ;
-- Value Objects ;
+- [Entities](/fr/blog/ddd-entity-identity/) ;
+- [Value Objects](/fr/blog/ddd-value-object/) ;
 - [Aggregates](/fr/blog/ddd-aggregate-consistency-boundary/) ;
 - Domain Events ;
-- Domain Services ;
+- [Domain Services](/fr/blog/ddd-domain-service/) ;
 - etc.
 
 Soit le DDD **tactique**.
@@ -25,7 +25,7 @@ Et on rate la partie **stratégique** :
 - analyse du domaine et des [sous-domaines](/fr/blog/core-supporting-generic-subdomains/) ;
 - analyse des [contextes](/fr/blog/subdomains-vs-bounded-contexts/) ;
 - relations entre contextes ([context map](/fr/blog/why-design-bounded-contexts/)) ;
-- ubiquitous language ;
+- [ubiquitous language](/fr/blog/ubiquitous-language-in-code/) ;
 - etc.
 
 Alors que c'est, et de très loin, **le** plus important du DDD.

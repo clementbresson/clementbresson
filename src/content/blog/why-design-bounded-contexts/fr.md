@@ -31,8 +31,8 @@ Vous diminuez ainsi les contraintes organisationnelles sur le code, qui reste pl
 
 Et ce, grâce à la context map (la cartographie de vos bounded contexts et de leurs relations) :
 
-- Quels bounded contexts sont upstream ? Downstream ? (Qui dépend de qui.)
-- Lesquels appartiennent à des core subdomains et devront être choyés ? (Par exemple avec un Anti-Corruption Layer quand le core est downstream, ou un Open Host Service quand il est upstream.)
+- Quels bounded contexts sont [upstream ? Downstream ?](/fr/blog/context-map-upstream-downstream/) (Qui dépend de qui.)
+- Lesquels appartiennent à des core subdomains et devront être choyés ? (Par exemple avec un [Anti-Corruption Layer](/fr/blog/ddd-context-mapping-patterns/) quand le core est downstream, ou un Open Host Service quand il est upstream.)
 - Lesquels appartiennent à des supporting subdomains, et peuvent stratégiquement se contenter de suivre le modèle d'un autre ? (Conformist)
 - Certaines parties pourraient-elles être partagées dans un Shared Kernel, pour éviter trop de duplication ?
 - Ou au contraire, vivre leur vie chacune dans son coin ? (Separate Ways)

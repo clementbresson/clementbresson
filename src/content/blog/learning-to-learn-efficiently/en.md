@@ -45,4 +45,4 @@ That's what I make myself do for [each new business domain I have to learn for a
 
 Happy learning!
 
-PS: unfortunately, too few people really learned how to learn at school... but it's never too late!
+PS: unfortunately, too few people really [learned how to learn](/blog/ai-cannot-learn-for-you/) at school... but it's never too late!
